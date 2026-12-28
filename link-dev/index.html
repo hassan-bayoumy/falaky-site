@@ -18,6 +18,7 @@
       align-items: center; justify-content: center; gap: 12px;
       color: #E8E6F5; font: 500 18px system-ui, sans-serif;
     }
+    #splash-word { max-width: 20em; padding: 0 24px; text-align: center; }
     #splash i {
       width: 10px; height: 10px; border-radius: 50%; background: #F5B183;
       animation: glow 1.4s ease-in-out infinite alternate;
@@ -33,16 +34,35 @@
     // browser's language. The direction is the splash's alone: Flutter lays
     // out its own, and places its screen reader's nodes by transform from
     // where an RTL document would start them, the far edge (T0320).
-    if ((navigator.language || '').toLowerCase().startsWith('ar')) {
+    if ((navigator.language || '').toLowerCase().indexOf('ar') === 0) {
       document.documentElement.lang = 'ar';
       document.getElementById('splash').dir = 'rtl';
       document.getElementById('splash-word').textContent = 'فلكنا';
     }
     // Another link pasted over this one changes only what follows the #.
     window.addEventListener('hashchange', function () { location.reload(); });
+    var opened = false;
     window.addEventListener('flutter-first-frame', function () {
+      opened = true;
       document.getElementById('splash').remove();
     });
+    // A script that did not arrive, or that an old browser can't read, left the
+    // splash there for good (T0434). Nothing here may be newer than the oldest
+    // browser it speaks to. Should the page open after all, it takes the
+    // splash and these words with it.
+    function cannotOpen(event) {
+      var from = event.target && event.target.tagName;
+      if (opened || (from && from !== 'SCRIPT')) return;
+      // A script an app's own browser put here is not this page's fault.
+      var file = event.filename;
+      if (typeof file === 'string' && file.indexOf(location.origin) !== 0) return;
+      document.getElementById('splash-word').textContent =
+        document.documentElement.lang === 'ar'
+          ? 'تعذّر فتح هذه الصفحة هنا. تحقق من الاتصال، أو حدّث المتصفح، أو افتح الرابط في متصفح آخر.'
+          : 'This page can’t open here. Check the connection, update this browser, or open the link in another one.';
+    }
+    window.addEventListener('error', cannotOpen, true);
+    window.addEventListener('unhandledrejection', cannotOpen);
   </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>

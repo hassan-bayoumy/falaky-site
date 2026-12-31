@@ -28,7 +28,7 @@
 <!-- ======================== ENGLISH ======================== -->
 <section class="lang" lang="en">
 <h1>Falaky — Privacy Policy</h1>
-<p class="updated">Last updated: 27 December 2026 · Applies to the Falaky Android, iOS, web and desktop apps, to Falaky Vast (section 3), and to the Falaky Staging and Falaky Dev test builds.</p>
+<p class="updated">Last updated: 31 December 2026 · Applies to the Falaky Android, iOS, web and desktop apps, to Falaky Vast (section 3), and to the Falaky Staging and Falaky Dev test builds.</p>
 
 <p>Falaky (فلكي) is a personal life-management app. Our design principle is simple:
 <strong>your data is yours.</strong> It is processed on your device wherever possible, synced only
@@ -59,12 +59,23 @@ to your own account, never sold, and never used for advertising.</p>
       project we operate) so it follows you across your devices. Server-side access is isolated per
       user: our database enforces row-level security so an account can only ever read its own rows —
       and, for a group you share, the rows of that group, as below.</li>
+  <li><strong>Ways to pay you (optional):</strong> you can add how you are paid — a full IBAN, an
+      Aani number, an InstaPay address, a wallet's number or a payment link, with the bank's or
+      wallet's name, the name on the account and its currency. They are stored on our backend so
+      that they can be shown to the people you choose. Nobody sees one until you turn it on for
+      them, for each way separately: people you are linked with or share a group with; the people of
+      an event you joined, once it is ready to settle; and people without an account who open a link
+      you shared. Turn it off or remove it, and it leaves their phones the next time Falaky syncs
+      there; what somebody has already copied stays with them. In an event, the person who looks
+      after its money can be told whether you have added one, never what it is. You can also keep the
+      ways to pay a person who has no account; only you see those. These details are never written to
+      our logs, used for analytics or sent to an AI, and Falaky never moves money.</li>
   <li><strong>Groups you share (optional):</strong> you can invite a group's members who are Falaky
       users to share it. Nothing is shown to anyone until they accept. Once they join, the members of
       that group see its expenses, events, shares, debts and paybacks (and, in a space of two, its
       plans and the amount a month you agreed on), the bill items of its expenses, who
-      claimed which of them and who last changed each item, and the names the group gives its people (never anyone's email or phone
-      number) — and can add to them,
+      claimed which of them and who last changed each item, the names the group gives its people (never anyone's email or phone
+      number) and which of those people pays for another of them, a parent for a child say — and can add to them,
       within the permissions the group gives them. They never see your own transactions, accounts,
       budgets, other groups or anything else of yours. When a member gives you a share of one of its
       expenses, or claims one of its bill's items for you, Falaky tells you in the app — who, which
@@ -81,7 +92,7 @@ to your own account, never sold, and never used for advertising.</p>
       Whoever holds the link sees those bills: their items, who picked what, and the names of
       the people in that group or event. They also see that group's or event's report, as its
       members do: what each person had and owes, what they paid and paid back between them
-      there, and who pays whom — for that group's or event's expenses only. They never see
+      there, who pays whom, and which of those people pays for another — for that group's or event's expenses only. They never see
       other groups, anyone's own accounts or transactions, or anything personal. A report they
       download stays on their device. A guest's name and picks are stored with the group,
       where its members see them and they count like any member's. For each link we keep a
@@ -102,8 +113,15 @@ to your own account, never sold, and never used for advertising.</p>
       payment they recorded, they are told only that it was received. An expense you split from a
       payment of yours shows there under that payment's own words. A statement they download
       stays on their device. Their browser remembers what they last saw, with no amount, name or
-      word in it, to say what is new; that is not sent to us. A debt you recorded before is
-      seen there only if you bring it in. That link lasts until you turn it off. If you open someone's link as a guest, this policy applies to
+      word in it, to say what is new; that is not sent to us. Until you choose to show all your
+      records, the link shows only what is in the space of the two of you. Before you do, the app
+      shows you what they will see: every record between you two, older ones too, each with its
+      name, its day, its amount and what is left of it. Of a record in another group they see
+      the group's name and their own share, never the other people in it or their amounts. New
+      records between you two are then added by themselves, and you can keep any record to
+      yourself or go back to showing the space alone. For this your device writes those lines
+      for the link and keeps them with your account; you alone can read them there, and the
+      link's reader sees them only through the link. That link lasts until you turn it off. If you open someone's link as a guest, this policy applies to
       what you enter, and that group's owner can remove it; ask us at the address in section 9
       for anything else. If you sign in from a link and ask to join, the person who shared the
       link and the group's owner see the name you go by there and your e-mail address, so
@@ -279,7 +297,7 @@ be announced in the app. Questions or requests:
 <!-- ======================== ARABIC ======================== -->
 <section class="lang" lang="ar" dir="rtl">
 <h1>فلكي — سياسة الخصوصية</h1>
-<p class="updated">آخر تحديث: 27 ديسمبر 2026 · تسري على تطبيقات فلكي لأندرويد وiOS والويب وسطح المكتب، وعلى فلكي Vast (القسم ٣)، وعلى نسختي الاختبار Falaky Staging وFalaky Dev.</p>
+<p class="updated">آخر تحديث: 31 ديسمبر 2026 · تسري على تطبيقات فلكي لأندرويد وiOS والويب وسطح المكتب، وعلى فلكي Vast (القسم ٣)، وعلى نسختي الاختبار Falaky Staging وFalaky Dev.</p>
 
 <p>«فلكي» تطبيق شخصي لإدارة الحياة. مبدأنا بسيط: <strong>بياناتك ملكك.</strong> تُعالَج على جهازك
 كلما أمكن، ولا تُزامَن إلا إلى حسابك أنت، ولا تُباع أبدًا، ولا تُستخدم للإعلانات.</p>
@@ -306,10 +324,18 @@ be announced in the app. Questions or requests:
       <strong>مشفَّرًا على جهازك</strong> ويُزامَن إلى خادمنا (مشروع Supabase نديره) ليتبعك عبر
       أجهزتك. والوصول على الخادم معزول لكل مستخدم: قاعدة البيانات تفرض أمان مستوى الصفوف بحيث لا
       يقرأ أي حساب إلا صفوفه هو — وصفوف المجموعة التي تشاركها، كما يلي.</li>
+  <li><strong>طرق الدفع لك (اختياري):</strong> يمكنك إضافة كيف يُدفع لك — رقم آيبان كامل، أو رقم «آني»، أو
+      عنوان «إنستاباي»، أو رقم محفظة، أو رابط دفع، مع اسم البنك أو المحفظة، والاسم على الحساب، وعملته.
+      وتُحفظ على خوادمنا لتظهر لمن تختارهم. لا يرى أحد أيًّا منها حتى تشغّلها له، ولكل طريقة على حدة: من
+      ترتبط بهم أو تشاركهم مجموعة؛ وأهل مناسبة انضممت إليها متى صارت جاهزة للتسوية؛ ومن ليس لديهم حساب
+      ويفتحون رابطًا شاركته. وإن أطفأتها أو أزلتها اختفت من هواتفهم عند المزامنة التالية لفلكي فيها، أما
+      ما نسخه أحدهم فيبقى عنده. وفي المناسبة، قد يُخبَر المسؤول عن مالها هل أضفت طريقة، لا ما هي أبدًا.
+      ويمكنك أيضًا حفظ طرق الدفع لشخص ليس لديه حساب، ولا يراها سواك. ولا تُكتب هذه التفاصيل في سجلّاتنا
+      التقنية، ولا تُستخدم في التحليلات، ولا تُرسل إلى ذكاء اصطناعي، وفلكي لا ينقل المال أبدًا.</li>
   <li><strong>المجموعات التي تشاركها (اختياري):</strong> يمكنك دعوة أعضاء مجموعة ممن يستخدمون فلكي
       لمشاركتها. لا يظهر شيء لأحد حتى يقبل. وبعد انضمامهم، يرى أعضاء تلك المجموعة مصاريفها
       وفعالياتها وحصصها وديونها وتسوياتها (وفي مساحة من شخصين خططها والمبلغ الشهري المتفق عليه)، وبنود فواتير مصاريفها ومن اختار كل بند منها ومن غيّر كل بند آخر مرة، والأسماء التي تعطيها المجموعة لأشخاصها (لا
-      بريد أحد ولا رقم هاتفه أبدًا) — ويمكنهم الإضافة إليها ضمن الصلاحيات التي تمنحها المجموعة لهم.
+      بريد أحد ولا رقم هاتفه أبدًا)، ومن منهم يدفع عن غيره منهم، كوالد عن طفله — ويمكنهم الإضافة إليها ضمن الصلاحيات التي تمنحها المجموعة لهم.
       ولا يرون أبدًا معاملاتك أو حساباتك أو ميزانياتك أو مجموعاتك الأخرى أو أي شيء آخر يخصك. وحين
       يخصّص لك عضو حصة من أحد مصاريفها، أو يختار لك بندًا من فاتورته، يخبرك فلكي داخل التطبيق — من، وفي أي فعالية، وكم — ويرى ذلك
       العضو هل قبلتها أم قلت إنها ليست لك. ويمكن لأي شخص مغادرة المجموعة في أي وقت؛ ويبقى ما أضافه
@@ -321,7 +347,7 @@ be announced in the app. Questions or requests:
   <li><strong>روابط المشاركة (اختيارية):</strong> يمكنك إرسال رابط إلى فواتير مجموعة أو مناسبة، ليختار
       من لا يملك فلكي ما أخذه عبر الويب دون حساب. يرى كل من لديه الرابط تلك الفواتير: أصنافها، ومن اختار
       ماذا، وأسماء الأشخاص في تلك المجموعة أو المناسبة. ويرى أيضًا تقرير تلك المجموعة أو المناسبة كما
-      يراه أعضاؤها: ما أخذه كل شخص وما عليه، وما دفعوه وما ردّوه بعضهم لبعض فيها، ومن يدفع لمن — لمصروفات
+      يراه أعضاؤها: ما أخذه كل شخص وما عليه، وما دفعوه وما ردّوه بعضهم لبعض فيها، ومن يدفع لمن، ومن منهم يدفع عن غيره — لمصروفات
       تلك المجموعة أو المناسبة وحدها. ولا يرى أبدًا المجموعات الأخرى أو حسابات أي أحد أو معاملاته الخاصة
       أو أي شيء شخصي. والتقرير الذي ينزّله يبقى على جهازه. يُحفظ اسم الضيف واختياراته مع المجموعة، فيراها أعضاؤها وتُحتسب
       كاختيارات أي عضو. ونحتفظ لكل رابط بصيغة مشفّرة لرمزه ولأي رقم سري، وبجلسة عشوائية لكل ضيف، وبأوقات
